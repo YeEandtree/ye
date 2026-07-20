@@ -1,0 +1,8 @@
+node_modules/
+dist/
+.npm-cache/
+.gh-cli/
+.gh-auth-output.txt
+.gh-auth-error.txt
+vite.log
+vite.error.log
